@@ -1,3 +1,3 @@
 * maximální šířka 120 znaků
-# odsazování
+## odsazování
 * odsazuje se tabulátorem
