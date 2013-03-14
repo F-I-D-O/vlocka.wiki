@@ -1,6 +1,6 @@
-* maximální šířka 120 znaků
-* žádné závorky se neodsazují od textu
-* od operátorů se text odděluje mezerou
+* maximální šířka řádku je 120 znaků
+* žádné závorky se neodsazují od okolního kódu
+* od operátorů se kód odděluje mezerou
 * pro jména proměnných a funkcí v PHP se používá snake_case
 ## odsazování ##
-* odsazuje se tabulátorem
+* odsazuje se jedním tabulátorem
