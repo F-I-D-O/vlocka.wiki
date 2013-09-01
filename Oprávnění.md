@@ -1,3 +1,4 @@
 * bez přihlášení - úroveň 0
 * vedoucí - úroveň 10
-* admin - úroveň 20
+* vedoucí oddílu - úroveň 20
+* hlavní admin - úroveň 25
