@@ -4,3 +4,4 @@
 * pro jména proměnných a funkcí v PHP se používá snake_case
 ## odsazování ##
 * odsazuje se jedním tabulátorem
+* velikost tabulátoru je 4
