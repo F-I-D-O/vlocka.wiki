@@ -1,0 +1,1 @@
+1. pro kostanty které značí cílové jméno souboru se používá const. Pro složené konsatnty se používá define, tyto neměnit!
