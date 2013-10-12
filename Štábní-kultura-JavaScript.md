@@ -1,0 +1,1 @@
+* pro jména proměnných a funkcí v JavaSctriptu se používá camelCase
