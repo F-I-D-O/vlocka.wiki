@@ -1,0 +1,1 @@
+* pro jména proměnných a funkcí v PHP se používá snake_case
