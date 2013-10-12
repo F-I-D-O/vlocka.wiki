@@ -10,8 +10,12 @@
 # Mezery
 od operátorů se kód odděluje mezerou
 ## Závorky
+
 ### mezera patří
+
 * vně závorek u řídících příkazů
+
 ### mezera NEpatří
+
 * uvnitř závorek
 * vně závorek u názvu funkce
