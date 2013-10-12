@@ -8,7 +8,7 @@
 * velikost tabulátoru je 4
 
 # Mezery
-* od operátorů se kód odděluje mezerou
+od operátorů se kód odděluje mezerou
 ## Závorky
 ### mezera patří
 * vně závorek u řídících příkazů
