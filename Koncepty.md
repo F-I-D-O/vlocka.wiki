@@ -1,1 +1,3 @@
-* koncept js aplikace vyloučen kvůli nefunkčnosti odkazů a kvůli nefunkčnosti tlačítek zpět a vpřed
+* kvůli seo ponechámje jako servrem řízenou aplikaci
+* server framework bude vybán, phalcon bohužel na serveru není, zatím předvybrán laravel
+* js zatím vypadá na react.js
